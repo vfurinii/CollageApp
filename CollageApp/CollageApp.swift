@@ -8,7 +8,7 @@
 import SwiftUI
 
 @main
-struct CollageAppApp: App {
+struct CollageApp: App {
     var body: some Scene {
         WindowGroup {
             ContentView()
